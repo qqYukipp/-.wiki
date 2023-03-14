@@ -8,8 +8,7 @@
 * `abbc`
 _ppaa_
 ****jjkkll****
-
-***
+`
 #include <stdio.h>
 int head,e[100],ne[100],idx;
 void init(void){
@@ -53,6 +52,5 @@ int main(void){
   for(int i = head;i!=-1;i = ne[i])
     printf("%d ",e[i]);
   return 0;
-}
+}`
 
-***
